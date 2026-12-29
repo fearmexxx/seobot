@@ -1,4 +1,4 @@
-# VBE SEO Weekly Growth & Optimization Plan — 2026-12-24
+# VBE SEO Weekly Growth & Optimization Plan — 2026-12-29
 
 Target: **https://www.vbe.com.vn** (VBE Event Agency, Ho Chi Minh City)
 
