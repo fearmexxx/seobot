@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+reports/cron.log
+.DS_Store

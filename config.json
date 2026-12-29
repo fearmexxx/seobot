@@ -1,0 +1,53 @@
+{
+  "site_url": "https://www.vbe.com.vn",
+  "sitemap_url": "https://www.vbe.com.vn/sitemap.xml",
+  "robots_url": "https://www.vbe.com.vn/robots.txt",
+  "user_agent": "VBE-SEO-Audit-Bot/1.0 (+https://www.vbe.com.vn)",
+  "request_timeout_seconds": 15,
+  "max_workers": 6,
+  "max_internal_link_checks": 60,
+  "thresholds": {
+    "title_min": 30,
+    "title_max": 65,
+    "meta_desc_min": 110,
+    "meta_desc_max": 165,
+    "min_word_count": 250,
+    "slow_ttfb_ms": 1200,
+    "large_html_kb": 350
+  },
+  "target_keywords": {
+    "en": [
+      "event agency ho chi minh city",
+      "event production company vietnam",
+      "corporate event production hcmc",
+      "year end party ho chi minh city",
+      "product launch event ho chi minh city",
+      "brand activation vietnam",
+      "university campus activation vietnam",
+      "livestream hybrid events vietnam",
+      "esports event production vietnam",
+      "gala dinner ho chi minh city",
+      "conference organizer hcmc",
+      "corporate anniversary event vietnam"
+    ],
+    "vi": [
+      "công ty tổ chức sự kiện tphcm",
+      "dịch vụ tổ chức sự kiện trọn gói",
+      "tổ chức year end party tphcm",
+      "tổ chức tiệc tất niên công ty",
+      "tổ chức gala dinner",
+      "tổ chức hội nghị khách hàng",
+      "tổ chức lễ ra mắt sản phẩm",
+      "brand activation tphcm",
+      "activation trường đại học",
+      "tổ chức lễ kỷ niệm thành lập công ty",
+      "sản xuất livestream sự kiện",
+      "báo giá tổ chức sự kiện"
+    ]
+  },
+  "indexnow": {
+    "enabled": false,
+    "key": "",
+    "key_location": ""
+  }
+}
