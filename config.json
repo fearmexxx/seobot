@@ -2,7 +2,7 @@
   "site_url": "https://www.vbe.com.vn",
   "sitemap_url": "https://www.vbe.com.vn/sitemap.xml",
   "robots_url": "https://www.vbe.com.vn/robots.txt",
-  "user_agent": "VBE-SEO-Audit-Bot/1.0 (+https://www.vbe.com.vn)",
+  "user_agent": "VBE-SEO-Audit-Bot/2.0 (+https://www.vbe.com.vn)",
   "request_timeout_seconds": 15,
   "max_workers": 6,
   "max_internal_link_checks": 60,
@@ -44,6 +44,181 @@
       "sản xuất livestream sự kiện",
       "báo giá tổ chức sự kiện"
     ]
+  },
+  "pagespeed": {
+    "api_key": "",
+    "strategies": ["mobile", "desktop"],
+    "urls": [
+      "https://www.vbe.com.vn/",
+      "https://www.vbe.com.vn/vi",
+      "https://www.vbe.com.vn/services",
+      "https://www.vbe.com.vn/vi/dich-vu",
+      "https://www.vbe.com.vn/contact",
+      "https://www.vbe.com.vn/vi/lien-he",
+      "https://www.vbe.com.vn/calculator"
+    ]
+  },
+  "gsc": {
+    "site_url": "sc-domain:vbe.com.vn",
+    "striking_distance_min_pos": 4.5,
+    "striking_distance_max_pos": 20.0,
+    "low_ctr_threshold": 0.03
+  },
+  "discovery": {
+    "seeds": {
+      "en": [
+        "event agency ho chi minh",
+        "event production vietnam",
+        "year end party ho chi minh",
+        "product launch event vietnam",
+        "brand activation vietnam",
+        "gala dinner ho chi minh",
+        "corporate event planner hcmc",
+        "livestream event production vietnam"
+      ],
+      "vi": [
+        "công ty tổ chức sự kiện tphcm",
+        "tổ chức year end party tphcm",
+        "tổ chức gala dinner tphcm",
+        "tổ chức lễ ra mắt sản phẩm",
+        "báo giá tổ chức sự kiện",
+        "tổ chức hội nghị khách hàng",
+        "brand activation tphcm",
+        "dịch vụ livestream sự kiện tphcm"
+      ]
+    },
+    "exclude_terms": [
+      "việc làm",
+      "tuyển dụng",
+      "từ điển",
+      "mẫu đơn",
+      "giáo trình",
+      "pdf",
+      "salary",
+      "jobs",
+      "careers",
+      "internship",
+      "resume",
+      "cv ",
+      "wikipedia",
+      "nghĩa là gì",
+      "tiếng anh là gì",
+      "tophomestay",
+      "famous food",
+      "what is "
+    ]
+  },
+  "service_clusters": {
+    "en": [
+      {
+        "name": "Corporate Event Production",
+        "url": "/services/corporate-event-production",
+        "anchor": "corporate event production in Ho Chi Minh City",
+        "keywords": ["corporate event", "kick-off", "kick off", "townhall", "conference", "brief template", "risk management"]
+      },
+      {
+        "name": "Year-End Parties",
+        "url": "/services/year-end-party",
+        "anchor": "year-end party production in HCMC",
+        "keywords": ["year end party", "year-end party", "tat nien", "awards recognition", "run of show"]
+      },
+      {
+        "name": "Product Launch Events",
+        "url": "/services/product-launch-events",
+        "anchor": "product launch event services in Vietnam",
+        "keywords": ["product launch", "product reveal", "press kol", "dealer launch", "retail roadshow"]
+      },
+      {
+        "name": "Brand Activation",
+        "url": "/services/brand-activation",
+        "anchor": "brand activation campaigns in Vietnam",
+        "keywords": ["brand activation", "mall booth", "experiential", "offline brand", "roadshow"]
+      },
+      {
+        "name": "University Campus Activation",
+        "url": "/services/university-campus-activation",
+        "anchor": "university campus activation in Vietnam",
+        "keywords": ["campus activation", "campus tour", "university", "student", "hutech", "uef"]
+      },
+      {
+        "name": "Livestream & Hybrid Events",
+        "url": "/services/livestream-hybrid-events",
+        "anchor": "livestream and hybrid event production",
+        "keywords": ["livestream", "hybrid event", "multi-camera", "broadcast"]
+      },
+      {
+        "name": "Esports & Special Events",
+        "url": "/services/esports-special-events",
+        "anchor": "esports and special event production",
+        "keywords": ["esports", "gaming", "talk show", "tech beat", "expert challenge", "tournament"]
+      }
+    ],
+    "vi": [
+      {
+        "name": "Tổ chức sự kiện doanh nghiệp",
+        "url": "/vi/dich-vu/to-chuc-su-kien-doanh-nghiep",
+        "anchor": "dịch vụ tổ chức sự kiện doanh nghiệp trọn gói",
+        "keywords": ["sự kiện doanh nghiệp", "kick-off", "kick off", "brief tổ chức sự kiện", "timeline tổ chức sự kiện", "rủi ro sự kiện"]
+      },
+      {
+        "name": "Tổ chức Year End Party TP.HCM",
+        "url": "/vi/dich-vu/to-chuc-year-end-party-tphcm",
+        "anchor": "dịch vụ tổ chức Year End Party tại TP.HCM",
+        "keywords": ["year end party", "tiệc tất niên", "tiệc cuối năm", "kịch bản mc", "vinh danh"]
+      },
+      {
+        "name": "Tổ chức Gala Dinner",
+        "url": "/vi/dich-vu/to-chuc-gala-dinner",
+        "anchor": "tổ chức gala dinner chuyên nghiệp",
+        "keywords": ["gala dinner", "tri ân cuối năm", "vinh danh khen thưởng"]
+      },
+      {
+        "name": "Tổ chức hội nghị khách hàng",
+        "url": "/vi/dich-vu/to-chuc-hoi-nghi-khach-hang",
+        "anchor": "dịch vụ tổ chức hội nghị khách hàng",
+        "keywords": ["hội nghị khách hàng", "hội nghị đại lý", "đại lý đối tác", "tri ân khách hàng"]
+      },
+      {
+        "name": "Tổ chức lễ kỷ niệm thành lập công ty",
+        "url": "/vi/dich-vu/to-chuc-le-ky-niem-thanh-lap-cong-ty",
+        "anchor": "tổ chức lễ kỷ niệm thành lập công ty",
+        "keywords": ["kỷ niệm thành lập", "anniversary", "30 năm", "20 năm", "10 năm"]
+      },
+      {
+        "name": "Tổ chức lễ ra mắt sản phẩm",
+        "url": "/vi/dich-vu/to-chuc-le-ra-mat-san-pham",
+        "anchor": "dịch vụ tổ chức lễ ra mắt sản phẩm",
+        "keywords": ["ra mắt sản phẩm", "product reveal", "báo chí kol", "điểm bán roadshow"]
+      },
+      {
+        "name": "Brand Activation",
+        "url": "/vi/dich-vu/brand-activation",
+        "anchor": "triển khai chiến dịch Brand Activation tại TP.HCM",
+        "keywords": ["brand activation", "booth activation", "đo lường lead", "trung tâm thương mại"]
+      },
+      {
+        "name": "Activation trường đại học",
+        "url": "/vi/dich-vu/activation-truong-dai-hoc",
+        "anchor": "dịch vụ activation trường đại học",
+        "keywords": ["activation trường đại học", "campus activation", "campus tour", "sinh viên", "hutech", "uef"]
+      },
+      {
+        "name": "Livestream sự kiện",
+        "url": "/vi/dich-vu/livestream-su-kien",
+        "anchor": "dịch vụ livestream sự kiện chuyên nghiệp",
+        "keywords": ["livestream", "hybrid"]
+      },
+      {
+        "name": "Esports & sự kiện đặc biệt",
+        "url": "/vi/dich-vu/esports-su-kien-dac-biet",
+        "anchor": "sản xuất giải đấu eSports và sự kiện đặc biệt",
+        "keywords": ["esports", "gaming", "talk show", "tech beat", "expert challenge"]
+      }
+    ]
+  },
+  "alerts": {
+    "score_drop_threshold": 2.0,
+    "github_issue_enabled": true
   },
   "indexnow": {
     "enabled": false,
