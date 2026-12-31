@@ -2,8 +2,8 @@
 
 Links inside `<header>`, `<nav>`, and `<footer>` are **excluded** so you see true in-content editorial authority.
 
-- **Total Unique Contextual Body Links:** 800
-- **Avg Contextual Outbound / Page:** 6.8
+- **Total Unique Contextual Body Links:** 798
+- **Avg Contextual Outbound / Page:** 6.6
 - **Under-Linked Pages (<= 1 body inbound):** 2
 - **Missing Service / CTA Link Opportunities:** 21
 
@@ -11,28 +11,30 @@ Links inside `<header>`, `<nav>`, and `<footer>` are **excluded** so you see tru
 
 | Lang | Body Inbound | Body Outbound | URL |
 |---|---:|---:|---|
-| EN | 0 | 1 | `/calculator` |
-| EN | 1 | 8 | `/services` |
-| VI | 2 | 3 | `/vi/dich-vu/to-chuc-gala-dinner` |
-| VI | 2 | 3 | `/vi/dich-vu/to-chuc-le-ky-niem-thanh-lap-cong-ty` |
-| VI | 3 | 4 | `/vi/dich-vu/to-chuc-hoi-nghi-khach-hang` |
-| VI | 4 | 5 | `/vi/dich-vu/livestream-su-kien` |
+| EN | 0 | 2 | `/calculator` |
+| EN | 1 | 9 | `/services` |
+| EN | 2 | 2 | `/services/company-kick-off` |
+| VI | 2 | 4 | `/vi/dich-vu/to-chuc-gala-dinner` |
+| VI | 2 | 4 | `/vi/dich-vu/to-chuc-kick-off` |
+| VI | 2 | 4 | `/vi/dich-vu/to-chuc-le-ky-niem-thanh-lap-cong-ty` |
+| VI | 3 | 5 | `/vi/dich-vu/to-chuc-hoi-nghi-khach-hang` |
+| VI | 4 | 6 | `/vi/dich-vu/livestream-su-kien` |
 | EN | 5 | 5 | `/services/livestream-hybrid-events` |
 | EN | 6 | 4 | `/services/esports-special-events` |
 | EN | 6 | 4 | `/services/university-campus-activation` |
-| VI | 6 | 6 | `/vi/dich-vu/activation-truong-dai-hoc` |
-| VI | 6 | 5 | `/vi/dich-vu/esports-su-kien-dac-biet` |
+| VI | 6 | 7 | `/vi/dich-vu/activation-truong-dai-hoc` |
+| VI | 6 | 6 | `/vi/dich-vu/esports-su-kien-dac-biet` |
 | EN | 7 | 7 | `/services/brand-activation` |
-| VI | 7 | 8 | `/vi/dich-vu/brand-activation` |
+| VI | 7 | 9 | `/vi/dich-vu/brand-activation` |
 | EN | 9 | 9 | `/services/product-launch-events` |
-| VI | 9 | 9 | `/vi/dich-vu/to-chuc-su-kien-doanh-nghiep` |
+| VI | 9 | 10 | `/vi/dich-vu/to-chuc-su-kien-doanh-nghiep` |
 | EN | 10 | 9 | `/services/corporate-event-production` |
-| VI | 10 | 11 | `/vi/dich-vu` |
-| VI | 10 | 11 | `/vi/dich-vu/to-chuc-le-ra-mat-san-pham` |
+| VI | 10 | 12 | `/vi/dich-vu/to-chuc-le-ra-mat-san-pham` |
+| VI | 11 | 12 | `/vi/dich-vu` |
 | EN | 15 | 10 | `/services/year-end-party` |
-| VI | 17 | 12 | `/vi/dich-vu/to-chuc-year-end-party-tphcm` |
-| EN | 56 | 0 | `/contact` |
-| VI | 60 | 0 | `/vi/lien-he` |
+| VI | 17 | 13 | `/vi/dich-vu/to-chuc-year-end-party-tphcm` |
+| EN | 57 | 0 | `/contact` |
+| VI | 62 | 0 | `/vi/lien-he` |
 
 ## 2. Recommended Blog / Case Study → Service & CTA Links
 
@@ -64,5 +66,5 @@ Links inside `<header>`, `<nav>`, and `<footer>` are **excluded** so you see tru
 
 | Body Inbound | Lang | URL | Title |
 |---:|---|---|---|
-| 0 | EN | `/calculator` | Event Budget Calculator | VBE Event Agency |
+| 0 | EN | `/calculator` | Event Budget Calculator for Vietnam | VBE Event Agency |
 | 1 | EN | `/services` | Event Services in Ho Chi Minh City – Proposal in 24h |
