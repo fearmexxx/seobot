@@ -1,4 +1,4 @@
-# VBE Contextual Internal Link Audit — 2027-01-01
+# VBE Contextual Internal Link Audit — 2027-01-02
 
 Links inside `<header>`, `<nav>`, and `<footer>` are **excluded** so you see true in-content editorial authority.
 
